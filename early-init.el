@@ -11,7 +11,9 @@
 (let ((file-name-handler-alist-old file-name-handler-alist))
   (add-hook 'emacs-startup-hook
             (lambda ()
-              (setq file-name-handler-alist file-name-handler-alist-old)
+              (setq file-name-handler-alist
+                    (delete-dups (append file-name-handler-alist
+                                         file-name-handler-alist-old)))
               (setq-default inhibit-redisplay nil))))
 
 (setq gc-cons-threshold most-positive-fixnum
