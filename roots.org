@@ -903,6 +903,10 @@ other utility packages related to git.
              (magit-save-repository-buffers 'dontask)
              (magit-tramp-pipe-stty-settings 'pty)))
 
+  (use-package ediff
+    :custom ((ediff-window-setup-function 'ediff-setup-windows-plain)
+             (ediff-split-window-function 'split-window-horizontally)))
+
   (use-package why-this
     :custom (why-this-annotate-enable-heat-map nil)
     :custom-face
