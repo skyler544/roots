@@ -372,7 +372,6 @@ have neither evidence supporting the supposed benefit, nor reason to doubt it.
 #+BEGIN_SRC emacs-lisp
   (use-package emacs
     :custom
-    (gnutls-algorithm-priority "NORMAL:-VERS-TLS1.3")
     (auto-mode-case-fold nil)
     (pgtk-wait-for-event-timeout 0.001)
 
